@@ -1,0 +1,24 @@
+{
+  "_about": "Shared constants for the MAYNARD models (revaluation, rent control, buildout). Every model reads these through core/params.py instead of typing its own copy. Change a value here and rerun.",
+
+  "tax_rate_2026": {"value": 0.02657, "source": "Jersey City 2026 general tax rate, $2.657 per $100 (2026 bill = net assessment x rate on the city parcel data)"},
+  "tax_rate_2025": {"value": 0.02335, "source": "Jersey City 2025 general tax rate, $2.335 per $100 (MOD IV last-year tax = net x rate)"},
+  "rate_parts_2025": {"value": {"municipal": 0.860, "school": 1.046, "county": 0.429}, "source": "2025 rate breakdown, per $100 (sums to 2.335)"},
+  "city_share_regular": {"value": 0.368, "source": "Municipal share of the rate: 0.860 / 2.335 (2025 breakdown)"},
+  "county_share_of_rate": {"value": 0.184, "source": "County share of the rate: 0.429 / 2.335"},
+  "city_share_pilot": {"value": 0.95, "source": "The city keeps 95% of a long-term PILOT's annual service charge; 5% goes to the county (N.J.S.A. 40A:20-12)"},
+
+  "avg_ratio_ty2026": {"value": 0.7282, "source": "NJ Chapter 123 average ratio for Jersey City, tax year 2026 (certified Oct 1, 2025; sales Jul 2024 - Jun 2025)"},
+  "avg_ratio_ty2027": {"value": 0.6669, "source": "NJ Chapter 123 average ratio for Jersey City, tax year 2027 (certified Oct 1, 2026; sales Jul 2025 - Jun 2026, compared with the 2026 assessments)"},
+  "chapter123_band": {"value": 0.15, "source": "Common level range: average ratio +/- 15% (N.J.S.A. 54:51A-6)"},
+  "valuation_date": {"value": "2026-01-01", "source": "Midpoint of the sales behind the tax year 2027 average ratio; the revaluation model values property at this date"},
+
+  "levy_2026": {"value": 1293.5e6, "source": "Jersey City 2026 taxable bills: classes 1, 2, 4A, 4B, 4C, 6A, net value x 2.657% (MOD IV)"},
+  "median_class2_bill_2026": {"value": 10886, "source": "Median 2026 bill of class 2 records (houses and condo units), MOD IV net x 2.657%"},
+  "jc_share_hudson_equalized": {"value": 0.464, "source": "Jersey City share of Hudson County equalized value (Table of Equalized Valuations, 2026)"},
+  "levy_shift_share": {"value": 0.90, "source": "Share of a lost JC tax dollar made up by other JC taxpayers if levies are held: 1 - county share of rate x share of a JC county-tax change landing in other towns = 1 - 0.184 x 0.536"},
+
+  "full_tax_test": {"value": 0.85, "source": "A lot billed at least 85% of net x rate is paying regular tax on its whole assessment (an ended PILOT or abatement), whatever the PILOT list or statute code says"},
+  "ordinance_first_year": {"value": 2027, "source": "What-if: Ord. 26-089 (introduced Oct 19, 2026; defeated Nov 12, 2026) as if adopted and effective for rents from 2027"},
+  "first_appeal_tax_year": {"value": 2028, "source": "Tax year 2027 is valued Oct 1, 2026, before the ordinance; 2028 (valued Oct 1, 2027) is the first an appeal can reflect it"}
+}

@@ -1,0 +1,198 @@
+{
+"1y": [
+{
+"size": "10-19",
+"age": "1940-79",
+"n": 31,
+"monthly_rent": 1429
+},
+{
+"size": "10-19",
+"age": "1980-99",
+"n": 23,
+"monthly_rent": 1427
+},
+{
+"size": "10-19",
+"age": "2000 on",
+"n": 19,
+"monthly_rent": 1530
+},
+{
+"size": "10-19",
+"age": "before 1940",
+"n": 40,
+"monthly_rent": 1379
+},
+{
+"size": "20-49",
+"age": "1940-79",
+"n": 55,
+"monthly_rent": 1317
+},
+{
+"size": "20-49",
+"age": "1980-99",
+"n": 21,
+"monthly_rent": 2287
+},
+{
+"size": "20-49",
+"age": "2000 on",
+"n": 37,
+"monthly_rent": 2656
+},
+{
+"size": "20-49",
+"age": "before 1940",
+"n": 59,
+"monthly_rent": 1384
+},
+{
+"size": "5-9",
+"age": "1940-79",
+"n": 43,
+"monthly_rent": 1634
+},
+{
+"size": "5-9",
+"age": "1980-99",
+"n": 16,
+"monthly_rent": 1786
+},
+{
+"size": "5-9",
+"age": "2000 on",
+"n": 16,
+"monthly_rent": 1629
+},
+{
+"size": "5-9",
+"age": "before 1940",
+"n": 64,
+"monthly_rent": 1587
+},
+{
+"size": "50+",
+"age": "1940-79",
+"n": 57,
+"monthly_rent": 1459
+},
+{
+"size": "50+",
+"age": "1980-99",
+"n": 71,
+"monthly_rent": 3056
+},
+{
+"size": "50+",
+"age": "2000 on",
+"n": 307,
+"monthly_rent": 3610
+},
+{
+"size": "50+",
+"age": "before 1940",
+"n": 56,
+"monthly_rent": 1669
+}
+],
+"5y": [
+{
+"size": "10-19",
+"age": "1940-79",
+"n": 99,
+"monthly_rent": 1304
+},
+{
+"size": "10-19",
+"age": "1980-99",
+"n": 36,
+"monthly_rent": 1243
+},
+{
+"size": "10-19",
+"age": "2000 on",
+"n": 27,
+"monthly_rent": 1513
+},
+{
+"size": "10-19",
+"age": "before 1940",
+"n": 75,
+"monthly_rent": 1446
+},
+{
+"size": "20-49",
+"age": "1940-79",
+"n": 123,
+"monthly_rent": 1303
+},
+{
+"size": "20-49",
+"age": "1980-99",
+"n": 40,
+"monthly_rent": 1856
+},
+{
+"size": "20-49",
+"age": "2000 on",
+"n": 84,
+"monthly_rent": 2301
+},
+{
+"size": "20-49",
+"age": "before 1940",
+"n": 97,
+"monthly_rent": 1412
+},
+{
+"size": "5-9",
+"age": "1940-79",
+"n": 126,
+"monthly_rent": 1465
+},
+{
+"size": "5-9",
+"age": "1980-99",
+"n": 49,
+"monthly_rent": 1426
+},
+{
+"size": "5-9",
+"age": "2000 on",
+"n": 44,
+"monthly_rent": 1343
+},
+{
+"size": "5-9",
+"age": "before 1940",
+"n": 128,
+"monthly_rent": 1530
+},
+{
+"size": "50+",
+"age": "1940-79",
+"n": 172,
+"monthly_rent": 1355
+},
+{
+"size": "50+",
+"age": "1980-99",
+"n": 177,
+"monthly_rent": 3274
+},
+{
+"size": "50+",
+"age": "2000 on",
+"n": 621,
+"monthly_rent": 3589
+},
+{
+"size": "50+",
+"age": "before 1940",
+"n": 128,
+"monthly_rent": 1860
+}
+]
+}

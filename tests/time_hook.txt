@@ -1,0 +1,30 @@
+# analysis hook: our own sales-based index (hedonic or smoothed) by neighborhood, fiscal-year points at each year's
+# January midpoint, log-linear between them (extrapolated past the ends)
+def _load_alt():
+    fn = {"hedonic": "price_index.json", "smooth": "price_index_rw.json"}.get(os.environ.get("VAL_TIME", "current").split("_")[0])
+    if not fn: return None
+    pj = json.load(open(W + "reval/" + fn))
+    def pts(ser): return [(int(p_["year"]) * 12 + 0, math.log(p_["idx"] / 100)) for p_ in ser if p_.get("idx")]
+    out = {}
+    for sg in ("all", "house", "condo"):
+        seg = pj["segments"][sg]
+        o = {h: pts(v["series"]) for h, v in seg["hoods"].items() if sum(1 for p_ in v["series"] if p_.get("idx")) >= 4}
+        o["__city"] = pts(seg["city"]); out[sg] = o
+    return out
+_ALT = _load_alt()
+_LH = json.load(open(W + "reval/lot_hood.json")); _HR = json.load(open(W + "reval/hood_rename.json"))
+def _alt_index(s, mk):
+    h = None
+    for k_ in s.get("k", []):
+        h = _LH.get(k_)
+        if h: break
+    A_ = _ALT["house" if s["g"] == "res" else "condo" if s["g"] == "condo" else "all"]   # houses / condo units / apartments
+    p = A_.get(h) or A_["__city"]
+    def at(m):
+        if m <= p[0][0]: (m0, v0), (m1, v1) = p[0], p[1]
+        elif m >= p[-1][0]: (m0, v0), (m1, v1) = p[-2], p[-1]
+        else:
+            j = max(i for i in range(len(p)) if p[i][0] <= m); (m0, v0), (m1, v1) = p[j], p[j + 1]
+        return v0 + (v1 - v0) * (m - m0) / (m1 - m0)
+    y, mo = int(mk[:4]), int(mk[5:7]); m = y * 12 + mo - 1
+    return math.exp(at(m) - at(AY * 12 + AM - 1))      # ratio x I(sale month) / I(Jan 2026), as for Zillow
